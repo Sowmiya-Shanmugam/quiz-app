@@ -4,11 +4,8 @@ body {
   background: #f4f6f9;
   margin: 0;
   padding: 0;
-  background-image: url('Assets/bgimg.jpg');
-<<<<<<< HEAD
-  background-repeat: no-repeat;
-=======
->>>>>>> c1a3b99f3abbe296e7e62df9226a79c114da0af0
+ background-image: url('Assets/bgimg.jpg');
+ background-repeat: no-repeat;
 background-size: cover;
 }
 
@@ -171,4 +168,13 @@ background-size: cover;
 
 .sidebar-toggle:hover {
   background: #0056b3;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;  
+    background-size: cover;         
+    background-repeat: no-repeat;   
+    background-position: center;
+  }
 }
