@@ -4,9 +4,11 @@ body {
   background: #f4f6f9;
   margin: 0;
   padding: 0;
- background-image: url('Assets/bgimg.jpg');
- background-repeat: no-repeat;
-background-size: cover;
+  background-image: url('Assets/bgimg.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
 .App {
